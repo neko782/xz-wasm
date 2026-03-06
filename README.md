@@ -1,6 +1,6 @@
 # xz-wasm
 
-Builds `liblzma` as a standalone WebAssembly module for WASI.
+Completely vibe coded script to build `liblzma` as a standalone WebAssembly module for WASI.
 
 ## Upstream
 
